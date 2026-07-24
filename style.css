@@ -1,0 +1,416 @@
+/*==========================================
+  SISTEM INFORMASI MINAT DAN BAKAT SISWA
+  SMA NEGERI 1 RANAH PESISIR
+===========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:linear-gradient(135deg,#dbeafe,#eff6ff,#f0f9ff);
+    min-height:100vh;
+
+}
+
+/*================ NAVBAR ================*/
+
+.navbar{
+
+    background:linear-gradient(90deg,#2563eb,#3b82f6,#60a5fa)!important;
+
+    padding:14px 25px;
+
+    box-shadow:0 10px 25px rgba(37,99,235,.25);
+
+}
+
+.navbar-brand{
+
+    color:white!important;
+
+    font-size:24px;
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+}
+
+.nav-link{
+
+    color:white!important;
+
+    font-weight:500;
+
+}
+
+.nav-link:hover{
+
+    color:#ffe082!important;
+
+}
+
+/*================ CARD ================*/
+
+.card{
+
+    border:none;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.90);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.15);
+
+}
+
+.card-header{
+
+    background:linear-gradient(135deg,#2563eb,#60a5fa);
+
+    color:white;
+
+    padding:20px;
+
+    border:none;
+
+}
+
+.card-header h3{
+
+    font-weight:700;
+
+    margin:0;
+
+}
+
+/*================ BUTTON ================*/
+
+.btn{
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:10px 22px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-primary{
+
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+
+}
+
+.btn-success{
+
+    background:linear-gradient(135deg,#10b981,#34d399);
+
+}
+
+.btn-warning{
+
+    background:linear-gradient(135deg,#f59e0b,#fbbf24);
+
+    color:white;
+
+}
+
+.btn-danger{
+
+    background:linear-gradient(135deg,#ef4444,#f87171);
+
+}
+
+.btn-secondary{
+
+    background:linear-gradient(135deg,#6b7280,#9ca3af);
+
+}
+
+.btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 20px rgba(0,0,0,.18);
+
+}
+
+/*================ FORM ================*/
+
+.form-control,
+.form-select{
+
+    border-radius:12px;
+
+    border:2px solid #dbeafe;
+
+    height:48px;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:#3b82f6;
+
+    box-shadow:0 0 10px rgba(59,130,246,.25);
+
+}
+
+/*================ TABLE ================*/
+
+.table{
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+}
+
+.table thead{
+
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+
+    color:white;
+
+}
+
+.table th{
+
+    text-align:center;
+
+    vertical-align:middle;
+
+}
+
+.table td{
+
+    vertical-align:middle;
+
+}
+
+.table-hover tbody tr:hover{
+
+    background:#eff6ff;
+
+    transition:.3s;
+
+}
+
+/*================ DASHBOARD BOX ================*/
+
+.box{
+
+    border-radius:25px;
+
+    padding:30px;
+
+    color:white;
+
+    position:relative;
+
+    overflow:hidden;
+
+    transition:.4s;
+
+}
+
+.box:hover{
+
+    transform:translateY(-8px) scale(1.03);
+
+}
+
+.box i{
+
+    font-size:55px;
+
+    opacity:.25;
+
+    position:absolute;
+
+    right:25px;
+
+    top:20px;
+
+}
+
+.box h2{
+
+    font-size:35px;
+
+    font-weight:700;
+
+}
+
+.box p{
+
+    margin-top:8px;
+
+    font-size:17px;
+
+}
+
+.bg-blue{
+
+    background:linear-gradient(135deg,#2563eb,#60a5fa);
+
+}
+
+.bg-green{
+
+    background:linear-gradient(135deg,#16a34a,#4ade80);
+
+}
+
+.bg-orange{
+
+    background:linear-gradient(135deg,#ea580c,#fb923c);
+
+}
+
+.bg-purple{
+
+    background:linear-gradient(135deg,#7c3aed,#a855f7);
+
+}
+
+/*================ BADGE ================*/
+
+.badge{
+
+    padding:9px 18px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+}
+
+/*================ TITLE ================*/
+
+.page-title{
+
+    font-size:32px;
+
+    font-weight:700;
+
+    color:#1e3a8a;
+
+}
+
+.page-subtitle{
+
+    color:#64748b;
+
+    margin-top:5px;
+
+}
+
+/*================ SEARCH ================*/
+
+.search-box{
+
+    width:380px;
+
+    max-width:100%;
+
+}
+
+/*================ FOOTER ================*/
+
+footer{
+
+    margin-top:40px;
+
+    text-align:center;
+
+    padding:20px;
+
+    color:#64748b;
+
+}
+
+/*================ ANIMATION ================*/
+
+.fade{
+
+    animation:fade .8s ease;
+
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*================ RESPONSIVE ================*/
+
+@media(max-width:768px){
+
+.box{
+
+margin-bottom:20px;
+
+}
+
+.page-title{
+
+font-size:25px;
+
+}
+
+.search-box{
+
+width:100%;
+
+}
+
+.navbar-brand{
+
+font-size:18px;
+
+}
+
+}
